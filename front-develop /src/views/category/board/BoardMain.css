@@ -1,0 +1,218 @@
+#board-main-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  padding: 32px 0;
+  background-color: white;
+  flex-wrap: wrap;
+}
+
+/* 카테고리 탭 */
+#board-main-wrapper .board-category {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-bottom: 20px;
+}
+
+#board-main-wrapper .category-tab {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  border: 1px solid #8eaccd;
+  color: white;
+  background-color: #8eaccd;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#board-main-wrapper .category-tab:hover {
+  background-color: #1976d2;
+}
+
+#board-main-wrapper .category-tab.active {
+  background-color: #1976d2;
+}
+
+/* 검색 바 */
+#board-main-wrapper .board-search-bar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  border-radius: 12px;
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+#board-main-wrapper .board-search-select,
+#board-main-wrapper .board-search-input {
+  padding: 10px;
+  border: 1px solid #bbbfca;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+#board-main-wrapper .board-search-input {
+  width: 830px;
+}
+
+#board-main-wrapper .board-search-button {
+  padding: 10px 16px;
+  background-color: #8eaccd;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+#board-main-wrapper .board-search-button:hover {
+  cursor: pointer;
+  background-color: #1976d2;
+}
+
+/* 작성 버튼 + 정렬 */
+#board-main-wrapper .board-item-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+#board-main-wrapper .board-write-button {
+  background-color: #8eaccd;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  text-align: center;
+  transition: background-color 0.2s ease;
+}
+
+#board-main-wrapper .board-write-button:hover {
+  background-color: #1976d2;
+  cursor: pointer;
+}
+
+#board-main-wrapper .board-order-list {
+  font-size: 14px;
+  color: #394867;
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+#board-main-wrapper .likes-order:hover,
+#board-main-wrapper .up-to-date-order:hover,
+#board-main-wrapper .views-order:hover {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* 글 목록 리스트 */
+#board-main-wrapper .board-item {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  border: 1px solid #bbbfca;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 10px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+#board-main-wrapper .board-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#board-main-wrapper .board-title {
+  font-size: 18px;
+  font-weight: bold;
+  width: 900px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+#board-main-wrapper .board-stats {
+  display: flex;
+  font-size: 14px;
+  font-weight: bold;
+  color: #888;
+  margin-bottom: 10px;
+}
+
+#board-main-wrapper .board-content {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+#board-main-wrapper .board-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #aaa;
+  align-items: center;
+  margin-top: 12px;
+}
+
+#board-main-wrapper .check-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#board-main-wrapper .footer-left {
+  display: flex;
+  gap: 16px;
+}
+
+#board-main-wrapper .footer-right {
+  display: flex;
+  gap: 12px;
+  margin-left: auto;
+}
+
+#board-main-wrapper .footer-right span {
+  display: inline-flex;
+  align-items: center;
+  font-size: 14px;
+  color: #888;
+}
+
+#board-main-wrapper .icon {
+  width: 18px;
+  height: 18px;
+  margin-right: 5px;
+  vertical-align: middle;
+}
+
+#board-main-wrapper .footer-right .like-count,
+#board-main-wrapper .footer-right .comment-count {
+  font-weight: bold;
+}
+
+/* 미디어 쿼리 - 화면 크기가 800px 이하일 때 */
+@media screen and (max-width: 800px) {
+  #board-main-wrapper .board-item {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  #board-main-wrapper {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  #board-main-wrapper .board-search-input {
+    width: 100%;
+  }
+}

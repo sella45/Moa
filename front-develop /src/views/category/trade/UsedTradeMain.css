@@ -1,0 +1,244 @@
+#trade-main-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  padding: 32px 0;
+  background-color: white;
+}
+
+/* 검색 바 */
+#trade-main-wrapper .trade-search-bar {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+  border-radius: 40px;
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+#trade-main-wrapper .trade-search-input {
+  padding: 10px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+
+#trade-main-wrapper .trade-search-input {
+  width: 830px;
+}
+
+#trade-main-wrapper .trade-search-button {
+  width: 30px;
+  height: 30px;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+/* 카테고리 및 정렬 */
+#trade-main-wrapper .order-category-container {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+#trade-main-wrapper .trade-category-icon {
+  width: 36px;
+  height: 36px;
+  background-image: url('/src/assets/images/list.png');
+  background-size: 100%;
+  cursor: pointer;
+}
+
+#trade-main-wrapper .trade-category-dropdown {
+  position: absolute;
+  z-index: 999;
+  top: 40px;
+  width: 150px;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  list-style: none;
+  padding: 5px 0;
+  margin: 0;
+}
+
+#trade-main-wrapper .trade-category-dropdown li {
+  padding: 10px;
+  cursor: pointer;
+}
+
+#trade-main-wrapper .trade-category-dropdown li:hover {
+  background-color: #ccc;
+}
+
+.trade-item-container {
+  display: flex;
+  align-items: center;
+}
+
+#trade-main-wrapper .my-shop-button,
+#trade-main-wrapper .write-button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+#trade-main-wrapper .write-icon {
+  width: 25px;
+  height: 25px;
+}
+
+#trade-main-wrapper .my-shop-icon {
+  width: 30px;
+  height: 30px;
+}
+
+#trade-main-wrapper .my-shop,
+#trade-main-wrapper .write {
+  font-weight: bold;
+}
+
+#trade-main-wrapper .trade-order-list {
+  font-size: 14px;
+  color: #394867;
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+#trade-main-wrapper .up-to-date-order:hover,
+#trade-main-wrapper .price-high-order:hover,
+#trade-main-wrapper .price-low-order:hover {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* 리스트 목록 */
+#trade-main-wrapper .trade-list {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px;
+}
+
+#trade-main-wrapper .trade-item {
+  width: 250px;
+  margin-bottom: 40px;
+}
+
+#trade-main-wrapper .item-container {
+  padding: 5px 5px;
+  font-size: 12px;
+  font-weight: bold;
+  color: #ccc;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+#trade-main-wrapper .block {
+  padding-left: 10px;
+  padding-right: 5px;
+  font-size: 10px;
+  color: #ccc;
+}
+
+#trade-main-wrapper .thumbnail-image {
+  position: relative;
+  height: 250px;
+  border: 1px solid #EFEEEA;
+  border-radius: 15px;
+}
+
+#trade-main-wrapper .trade-thumbnail {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+#trade-main-wrapper .profile-list {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 10px 0px;
+}
+
+#trade-main-wrapper .trade-profile-image {
+  width: 30px;
+  height: 30px;
+  border-radius: 100%;
+  border: 1px solid #EFEEEA;
+  background-size: 100%;
+}
+
+#trade-main-wrapper .user-nickname {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+#trade-main-wrapper .item-status {
+  font-size: 14px;
+  font-weight: bold;
+  padding: 10px 0px;
+  border-top: 1px solid #EFEEEA;
+}
+
+#trade-main-wrapper .title {
+  font-size: 18px;
+}
+
+#trade-main-wrapper .content-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0px;
+  border-bottom: 1px solid #EFEEEA;
+}
+
+#trade-main-wrapper .price {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+#trade-main-wrapper .creation-date {
+  font-size: 12px;;
+  color: #888;
+}
+
+#trade-main-wrapper .location {
+  font-size: 14px;
+  color: #888;
+  padding-top: 10px;
+}
+
+#trade-main-wrapper .sold-out-tag {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 15px 60px;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 5px;
+  white-space: nowrap;
+}
+
+#trade-main-wrapper .icon {
+  width: 18px;
+  height: 18px;
+  margin-right: 5px;
+  vertical-align: middle;
+}
